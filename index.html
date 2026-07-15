@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terra Flow</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Nav -->
+  <header class="nav">
+    <a href="#" class="logo">Terra Flow</a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#values">Values</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Rooted in nature</p>
+      <h1>Live gently<br /><em>on the earth</em></h1>
+      <p class="hero-sub">Thoughtfully made products for a slower, more intentional life.</p>
+      <a href="#products" class="btn">Explore the collection</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&auto=format&fit=crop" alt="Lush green forest landscape" />
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container narrow">
+      <p class="eyebrow">Our story</p>
+      <h2>Born from a love<br /><em>of the natural world</em></h2>
+      <p>Terra Flow began with a simple belief — that the things we bring into our homes should do no harm. Every material is chosen with care, every process considered from seed to shelf.</p>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="values" id="values">
+    <div class="container">
+      <p class="eyebrow center">What we stand for</p>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true">🌱</div>
+          <h3>Sustainably sourced</h3>
+          <p>Every raw material is traced back to its origin, ensuring ethical and regenerative practices.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true">♻️</div>
+          <h3>Zero waste design</h3>
+          <p>Packaging is compostable or reusable. We design with end-of-life in mind from the very start.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-icon" aria-hidden="true">🤝</div>
+          <h3>Fair trade always</h3>
+          <p>Our makers are paid fairly and work in safe, dignified conditions — no exceptions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <div class="container">
+      <p class="eyebrow center">The collection</p>
+      <h2 class="center">Made to last</h2>
+      <div class="products-grid">
+        <article class="product-card">
+          <img class="product-image" src="https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&auto=format&fit=crop" alt="Organic linen tote bag" />
+          <div class="product-info">
+            <h3>Forest Linen Tote</h3>
+            <p>Undyed, organic linen. Carries everything you need.</p>
+            <span class="price">$48</span>
+          </div>
+        </article>
+        <article class="product-card">
+          <img class="product-image" src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?w=600&auto=format&fit=crop" alt="Beeswax food wraps" />
+          <div class="product-info">
+            <h3>Beeswax Wrap Set</h3>
+            <p>Reusable food wraps infused with organic beeswax.</p>
+            <span class="price">$24</span>
+          </div>
+        </article>
+        <article class="product-card">
+          <img class="product-image" src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&auto=format&fit=crop" alt="Hand-thrown clay water carafe" />
+          <div class="product-info">
+            <h3>Clay Water Carafe</h3>
+            <p>Hand-thrown stoneware. Naturally cools your water.</p>
+            <span class="price">$72</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="quote">
+    <div class="container narrow">
+      <blockquote>
+        "The earth does not belong to us — we belong to the earth."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container narrow">
+      <p class="eyebrow center">Stay connected</p>
+      <h2 class="center">Join the community</h2>
+      <p class="center">Slow living tips, new arrivals, and stories from the field — delivered gently to your inbox.</p>
+      <form class="subscribe-form" novalidate>
+        <label for="email" class="sr-only">Email address</label>
+        <input type="email" id="email" name="email" placeholder="your@email.com" required />
+        <button type="submit" class="btn">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="logo">Terra Flow</span>
+      <p>© 2026 Terra Flow. Tread lightly.</p>
+      <nav aria-label="Footer navigation">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Instagram</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

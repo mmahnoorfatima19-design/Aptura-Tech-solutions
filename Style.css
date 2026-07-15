@@ -1,0 +1,179 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 15px;
+    background-color: rgba(255, 192, 203, 0.509);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* MAIN CONTAINER */
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;   /* IMPORTANT */
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* CARD */
+.card {
+    width: 100%;
+    max-width: 350px;   /* FIX */
+    height: auto;       /* FIX */
+    background-color: white;
+    border-radius: 10px;
+    padding-bottom: 20px;
+}
+
+/* IMAGE */
+.card .image {
+    position: relative;
+    top: -60px;
+    text-align: center;
+}
+
+.card .image img {
+    width: 90%;   /* responsive */
+    max-width: 330px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* TITLE */
+.card .title {
+    color: red;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    margin-top: -40px;
+    letter-spacing: 2px;
+}
+
+/* DESCRIPTION */
+.card .description {
+    width: 100%;
+    color: rgba(0, 123, 255, 0.753);
+    font-weight: 600;
+    font-size: 13px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.card .description p {
+    width: 90%;
+    text-align: center;
+}
+
+/* ICON BUTTONS */
+.card .left,
+.card .right {
+    height: 35px;
+    width: 35px;
+    background-color: rgba(255, 0, 0, 0.726);
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    position: absolute;
+}
+
+.card {
+    position: relative;
+}
+
+.card .left {
+    top: 234px;
+    left: 4px;
+}
+
+.card .right {
+    top: 239px;
+    right: 0px;
+}
+
+/* BOTTOM CONTENT */
+.card .bottom-content {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;  /* IMPORTANT */
+    gap: 10px;
+}
+
+.card .bottom-content .box {
+    width: 30%;
+    min-width: 90px;
+    text-align: center;
+}
+
+.card .bottom-content .box h4 {
+    font-weight: 600;
+}
+
+.card .bottom-content .box .qty-btn {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card .bottom-content .box .qty-btn button {
+    border-radius: 50%;
+    border: none;
+    background-color: rgba(204, 184, 184, 0.982);
+    font-size: 14px;
+    padding: 3px 6px;
+}
+
+/* BUTTON */
+.card .bottom-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card .bottom-btn button {
+    background-color: rgba(255, 0, 0, 0.913);
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+}
+/* respon */
+/* MOBILE */
+@media (max-width: 480px) {
+    .card {
+        max-width: 100%;
+    }
+
+    .card .title {
+        font-size: 16px;
+    }
+
+    .card .description p {
+        font-size: 12px;
+    }
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .main {
+        gap: 20px;
+    }
+
+    .card {
+        max-width: 300px;
+    }
+}
+
+/* LAPTOP */
+@media (max-width: 1024px) {
+    .main {
+        justify-content: center;
+    }
+}

@@ -1,0 +1,375 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    
+    background: radial-gradient(circle at center, #2d2f5f, #0b0b3c); 
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-btns {
+    display: flex; 
+    gap: 10px;
+    align-items: center; 
+    text-decoration: none;
+}
+.nav-btns a{
+  text-decoration: none;   
+ color:  #bbb;
+}
+
+.buy-btn {
+    background: #a78bfa;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    gap: 40px;
+}
+
+/* LEFT */
+
+.left {
+    flex: 1;
+}
+
+.badge {
+    background: rgba(255,255,255,0.1);
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+h1 span {
+    color:#a78bfa;
+}
+
+p {
+    color: #bbb;
+    margin-bottom: 25px;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.start {
+    background: #a78bfa;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.demo {
+    background: black;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* STATS */
+
+.stats {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.stats h2 {
+    font-size: 20px;
+}
+
+.stats p {
+    font-size: 13px;
+}
+
+/* RIGHT */
+
+.right {
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+
+}
+
+/* IMAGE ANIMATION */
+
+.right img {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    animation: floatImage 4s ease-in-out infinite;
+    transition: transform 0.4s ease;
+}
+
+/* Hover zoom */
+.right img:hover {
+    transform: scale(1.05);
+}
+
+/* Floating animation */
+@keyframes floatImage {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* GLASS ANIMATION */
+.glass-top{
+    position: absolute;
+    top: 30px;
+    left: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 4px 16px;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    color: white;
+    min-width: 180px;
+}
+
+/* icon circle */
+.glass-top .icon {
+    width: 40px;
+    height: 40px;
+    background: rgba(167, 139, 250, 0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* text styles */
+.glass-top .small {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.glass-top h3 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* Fade animation */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* GLASS */
+
+/* .glass {
+    position: absolute;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 8px 14px;
+    border-radius: 12px;
+    font-size: 12px;
+} */
+
+.glass-top{
+    top: -16%;
+    left: -5%;
+}
+.glass-bottom{
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 2px 13px;
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* icon */
+.glass-bottom .icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(0, 255, 157, 0.2);
+    color: #00ff9d;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+}
+
+/* text */
+.glass-bottom p {
+    font-size: 12px;
+    color: #ccc;
+}
+
+.glass-bottom h3 {
+    color: #00ff9d;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.glass-bottom{
+    bottom: -2%;
+    right: 5%;
+    color: #00ff9d;
+}
+
+/* ========================= */
+/* 📱 MOBILE (<=768px) */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    nav {
+        display: none; /* hide menu */
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .stats {
+        justify-content: center;
+    }
+
+    .right img {
+        max-width: 100%;
+    }
+}
+
+/* ========================= */
+/* 📱 TABLET (769px - 1024px) */
+/* ========================= */
+
+@media (max-width: 1024px) {
+
+    .hero {
+        padding: 40px;
+        gap: 30px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .right img {
+        max-width: 350px;
+    }
+}
+
+/* ========================= */
+/* 💻 LARGE SCREEN (1200+) */
+/* ========================= */
+
+@media (min-width: 1200px) {
+    .hero {
+        padding: 80px 100px;
+    }
+
+    h1 {
+        font-size: 56px;
+    }
+}
